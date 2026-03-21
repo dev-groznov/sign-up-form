@@ -1,0 +1,211 @@
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+
+*/
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+/* code */
+
+@font-face {
+    font-family: 'Norse Bold';
+    src: url('design/Norse-Bold.otf') format('opentype');
+}
+
+#root {
+    font-family: 'Norse Bold';
+}
+
+body {
+    background-color: #E5E7EB;
+}
+
+.content {
+    display: flex;
+}
+
+.left-part {
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    width: auto;
+    height: 15%;
+    width: 100%;
+    left: 0;
+    top: 20vh;
+}
+
+.logo-odin {
+    height: 90%;
+    width: auto;
+}
+
+.logo-odin-text {
+    font-size: 10vh;
+}
+
+.background-image {
+    height: 100vh;
+    width: auto;
+}
+
+.link {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: absolute;
+    color: #E5E7EB;
+    bottom: 1vh;
+}
+
+.unsplash {
+    color: #E5E7EB;
+}
+
+.right-part {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.body {
+    position: relative;
+    flex-grow: 1;
+    height: 34vh;
+    background-color: white;
+}
+
+.header,
+.footer {
+    height: 33vh;
+}
+
+.bold-text {
+    font-size: 1.6rem;
+    font-weight: 600;
+    padding: 20px 200px 20px 60px;
+}
+
+.first-text {
+    padding-top: 130px;
+    padding-bottom: 0;
+}
+
+.italics {
+    font: italic;
+}
+
+.btn {
+    position: absolute;
+    left: 60px;
+    bottom: -14vh;
+}
+
+.forms {
+    display: flex;
+}
+
+.left-forms, 
+.right-forms {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+     margin: 0 60px 0;
+     color: dimgray
+}
+
+input {
+    border: 1px solid #E5E7EB;
+    border-radius: 5px;
+    width: 300px;
+    padding-left: 5px;
+    margin: 0 60px 20px;
+}
+
+input:placeholder-shown {
+    border-color: #E5E7EB;
+}
+
+.create-account {
+    margin-bottom: 3vh;
+    width: 260px;
+    height: 50px;
+    border: 0;
+    border-radius: 10px;
+    font-weight: 700;
+    background-color: #596D48;
+    color: white;
+}
+
+.create-account:hover {
+    cursor: pointer;
+}
+
+.have-account {
+    font-size: 1.2rem;
+}
+
+.log-in {
+    text-decoration: none;
+    color:#596D48
+}
+
+input:invalid {
+    border-color: red;
+}
+
+input:focus {
+    outline: none;
+    border-color: blue;
+}
