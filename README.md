@@ -4,3 +4,7 @@ This is my first registration form. It only implements client-side data validati
 1. learned how to create different types of input fields
 2. learned how to format them
 3. practiced positioning
+
+[The Odin Project][def]
+
+[def]: https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form
